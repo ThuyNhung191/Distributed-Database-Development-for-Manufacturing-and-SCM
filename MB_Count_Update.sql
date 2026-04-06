@@ -1,0 +1,11 @@
+USE SCM_MB;
+GO
+ALTER PROCEDURE usp_DemPhieuNhapXuatToanQuoc AS
+BEGIN
+    SELECT 'Miền Bắc' AS KhuVuc, COUNT(*) AS TongPhieu FROM PhieuNhapXuat WHERE YEAR(NgayNX) = 2025
+    UNION ALL
+    SELECT 'Miền Trung' AS KhuVuc, ISNULL(cnt, 0) FROM OPENQUERY(MT_SERVER, 'SELECT COUNT(*) AS cnt FROM SCM_MT.dbo.PhieuNhapXuat WHERE YEAR(NgayNX) = 2025')
+    UNION ALL
+    SELECT 'Miền Nam' AS KhuVuc, ISNULL(cnt, 0) FROM OPENQUERY(MN_SERVER, 'SELECT COUNT(*) AS cnt FROM SCM_GLOBAL.dbo.PhieuNhapXuat WHERE YEAR(NgayNX) = 2025');
+END;
+GO
