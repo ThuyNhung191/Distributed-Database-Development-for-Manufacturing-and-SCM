@@ -1,4 +1,4 @@
-# Hệ Thống Quản Lý Kho Chuỗi Cung Ứng (SCM) Theo Mô Hình CSDL Phân Tán
+# Distributed-Database-Development-for-Manufacturing-and-SCM
 
 Đây là kho lưu trữ chứa toàn bộ mã nguồn và tài liệu của **Đồ án: Phát triển cơ sở dữ liệu phân tán cho Quản lý Sản xuất và Chuỗi Cung Ứng (SCM)**. Dự án tập trung vào việc quản lý hàng tồn kho, đồng bộ hóa dữ liệu và cung cấp giao diện hiển thị cho các chi nhánh trải dài ở các khu vực (Miền Bắc, Miền Trung, Miền Nam).
 
